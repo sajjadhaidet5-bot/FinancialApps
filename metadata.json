@@ -1,0 +1,6 @@
+{
+  "name": "Bank Statement Analyzer",
+  "description": "Upload .PDF and .CSV bank statements to generate comprehensive financial reports with opening/ending balances, income and expense donut/bar charts, category breakdowns, and tabular transaction records.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
